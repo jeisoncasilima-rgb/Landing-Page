@@ -1,0 +1,10 @@
+# Caché y configuración local de Wrangler
+.wrangler/
+.dev.vars
+
+# Respaldos
+*.zip
+
+# SO
+.DS_Store
+Thumbs.db
