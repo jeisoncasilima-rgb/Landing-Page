@@ -6,7 +6,7 @@
    Cambia aquí el número de WhatsApp y el mensaje.
    El número va en formato internacional sin "+"
    ni espacios: 57 = Colombia.                  */
-const WHATSAPP_NUMBER = "573219192374";
+const WHATSAPP_NUMBER = "573102409324"; // Número del chatbot (solo WhatsApp)
 const WHATSAPP_MESSAGE =
   "Hola Junior Salud 👋, me gustaría agendar una cita. ¿Me pueden brindar más información?";
 /* ────────────────────────────────────────────── */
